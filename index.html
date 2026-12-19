@@ -6,7 +6,7 @@ a{color:#0866D4}ul{padding-left:22px}nav{font-size:15px;margin-bottom:24px}nav a
 @media (prefers-color-scheme:dark){body{background:#14171E;color:#ECEAE4}a{color:#7DB4FF}}</style></head>
 <body><main><nav><a href="./">Privacy policy</a><a href="./support/">Support</a></nav>
 <h1>StartBy Privacy Policy</h1>
-<p>Last updated 16 December 2026</p>
+<p>Last updated 18 December 2026</p>
 <p>StartBy works out when you need to start getting ready so that you arrive on time. To do that it needs to know where you are going and where you are setting off from. This page explains exactly what it collects, what leaves your phone, and what never does.</p>
 <p>StartBy does not sell your data. There is no advertising in the app, and no advertiser, data broker or analytics company receives anything about you.</p>
 <h2>What stays on your phone</h2>
@@ -45,7 +45,8 @@ a{color:#0866D4}ul{padding-left:22px}nav{font-size:15px;margin-bottom:24px}nav a
 <p>Only people you are connected to can see those shifts. Other signed-in StartBy users can find you by the name you typed, and see only that name. You can turn that off in Coworkers. You can remove a coworker, or block or report somebody, at any time. They are not told. If you report somebody, StartBy keeps the report, the name they were using and the reason you picked, so it can be looked at. Offensive names are not allowed and will be removed.</p>
 <p>Stop sharing everything, in Coworkers, deletes your name, your shared shifts and your connections from the server.</p>
 <h2>Your voice</h2>
-<p>If you tap the microphone to add an event by speaking, StartBy turns your words into text with Apple's speech recognition. Where your iPhone can do this on the device, it does; otherwise Apple processes the sound under Apple's privacy policy. StartBy does not keep the recording and does not send your words to its server.</p>
+<p>If you tap the microphone to add an event by speaking, StartBy turns your words into text with Apple's speech recognition. Where your iPhone can do this on the device, it does; otherwise Apple processes the sound under Apple's privacy policy. StartBy does not keep the recording.</p>
+<p>To understand what you said (the event, the day, the time, the place, any stops), StartBy sends the text of your words, with today's date and time, through its server to Anthropic, the company that makes the Claude AI model. The sound itself is never sent. Your name, account, location and saved places are not sent with it. StartBy does not keep the text. Anthropic deletes it within 30 days (longer only if the law requires it or it breaks Anthropic's usage rules) and does not use it to train its AI models. It is never used for advertising. You always see the event and can change or cancel it before it is saved. If you would rather your words not be sent, type your event instead.</p>
 <h2>Crash reports</h2>
 <p>If StartBy stops unexpectedly, or a request to its server fails, a report is sent to Sentry, a crash-reporting service, so the fault can be found and fixed. These reports contain technical information only: the error, where in the app it happened, and device details such as the iPhone model and iOS version.</p>
 <p>They do not contain your addresses, your event names, your calendar, or your location. Web addresses are removed from every report before it is sent, in case one carries a place name. When a request to StartBy's server fails, the report says only that it failed, never where it was going or what was sent to it.</p>
@@ -78,6 +79,7 @@ a{color:#0866D4}ul{padding-left:22px}nav{font-size:15px;margin-bottom:24px}nav a
 <li><strong>RevenueCat</strong> — checks whether your subscription is active, and receives your account identifier and your purchase receipts</li>
 <li><strong>Apple</strong> — handles Sign in with Apple, any payment, speech recognition when your iPhone cannot do it itself, the Lock Screen card updates, and travel times used to check Google's</li>
 <li><strong>Google</strong> — handles Sign in with Google, if you choose it</li>
+<li><strong>Anthropic</strong> — reads the text of what you say when you add an event by voice, and returns the event details. It is not told who you are, and it deletes the text within 30 days</li>
 </ul>
 <h2>Changes</h2>
 <p>If this policy changes, the date at the top of this page changes with it.</p>
